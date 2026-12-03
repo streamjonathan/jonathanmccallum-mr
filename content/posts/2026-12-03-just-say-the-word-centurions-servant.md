@@ -30,8 +30,8 @@ description: "यीशु म्हणाले, 'जा! जसा तू व�
 
 पुढे वाचा:
 
+- [शताधिपतीचा सेवक: फक्त शब्द बोला — Matthew 8:5-13](https://jonathanmccallum-mr.pages.dev/2026/11/24/the-centurions-servant/)
 - [कनानी स्त्री: कुत्रेदेखील तुकडे खातात](https://jonathanmccallum-mr.pages.dev/2026/11/24/the-canaanite-woman/)
 - [सेवक राजा — त्याने त्यांचे पाय धुतले](https://jonathanmccallum-mr.pages.dev/2026/11/24/the-servant-king/)
 - [निर्दयी सेवक: खूप क्षमा मिळाली, थोडी दिली](https://jonathanmccallum-mr.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [छतावरून खाली उतरवलेला लकव्याचा रुग्ण: त्यांनी त्याला खाली उतरवले](https://jonathanmccallum-mr.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [कुष्ठरोगी बरा झाला: माझी इच्छा आहे](https://jonathanmccallum-mr.pages.dev/2026/11/24/the-leper-healed/)
